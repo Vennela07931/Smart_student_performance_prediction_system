@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Logistic Regression",
+    "key": "logistic_regression",
+    "accuracy": 85.78,
+    "f1": 85.24
+  },
+  {
+    "name": "Gradient Boosting",
+    "key": "gradient_boosting",
+    "accuracy": 85.33,
+    "f1": 84.93
+  },
+  {
+    "name": "SVM (RBF Kernel)",
+    "key": "svm",
+    "accuracy": 84.87,
+    "f1": 84.01
+  },
+  {
+    "name": "Decision Tree",
+    "key": "decision_tree",
+    "accuracy": 84.8,
+    "f1": 84.42
+  },
+  {
+    "name": "Random Forest",
+    "key": "random_forest",
+    "accuracy": 83.74,
+    "f1": 83.3
+  }
+]
